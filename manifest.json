@@ -1,0 +1,13 @@
+{
+  "name": "rejectYoutubeShort",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "description": "Youtubeショートを見れなくする",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": [
+      "delete_short_area.js"
+    ],
+    "run_at": "document_end"
+  }]
+}
